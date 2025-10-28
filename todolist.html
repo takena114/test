@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <style>
+    body{
+        background-image: linear-gradient(to right, rgb(113,65,168),rgba(44,114,251,1));
+        }
+    .todo{
+        width:98%;
+        height:500px;
+        background: #ffff;
+        border-radius:5px;
+        margin-top:40px;
+        margin-left:1%;
+        margin-right:1%;
+        padding-top:30px;
+        box-sizing:border-box;
+    }
+    .title{
+        font-size:30px;
+        font-weight:700;
+        text-align:center; /*文字居中*/
+    }
+    .in{
+        display:flex;
+        justify-content:center;/*因为展示形式为flex,所以用这个水平居中*/
+    }
+    .todoinput{
+        border:1px solid #dfe1e5;
+        outline:none;
+        width:60%;
+        height:50px;
+        border-radius:20px 0 0 20px;
+        padding-left:15px;
+        margin-bottom:20px; 
+    }
+    .button{
+        width:100px;
+        height:52px;
+        line-height:52px;/*行高设置为高实现垂直居中*/
+        text-align:center;
+        background-image: linear-gradient(to right, rgb(113,65,168),rgba(44,114,251,1));
+        border-radius:0 20px 20px 0;
+        color:#ffff;
+        cursor:pointer;
+        user-select: none;
+    }
+    .item{
+        display:flex;
+        box-sizing:border-box;/*包含padding和border的宽高，不让两者溢出*/
+        width:80%;
+        height:50px;
+        margin:8px auto;
+        padding:16px; 
+        border-radius: 20px;
+        box-shadow:rgba(149,157,165,0.2) 0px 8px 20px;
+        align-items:center;
+        justify-content: space-between;
+    }
+    .del{
+        color:red;
+    }
+    .completed{
+        text-decoration: line-through;
+        opacity:0.4;
+    }
+    </style>
+</head>
+<body>
+    <div class="todo">
+        <div class="title">A TODO LIST</div>
+        <div class="in">
+            <input class = "todoinput" type="text" placeholder="Add a Todo">
+            <div class="button">
+                Add Todo
+            </div>
+        </div>
+        <div class="item  completed">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            <div class="del">del</div>
+        </div>
+        <div class="item">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            <div class="del">del</div>
+        </div>
+        <div class="item">
+            <div>
+                <input type="checkbox">
+                <span class="name">吃饭</span>
+            </div>
+            <div class="del">del</div>
+        </div>
+    </div>
+</body>
+</html>
